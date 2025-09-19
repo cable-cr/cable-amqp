@@ -1,8 +1,10 @@
 name: cable-amqp
 version: 0.1.0
+description: AMQP backend for Cable.cr WebSocket framework
 
 authors:
   - Jeremy Woertink <jeremywoertink@gmail.com>
+  - Russ Smith <russ@bashme.org>
 
 crystal: '>= 1.12.1'
 
@@ -15,10 +17,10 @@ development_dependencies:
   cable:
     github: cable-cr/cable
     branch: master
-    # version: ~> 0.4
 
   ameba:
     github: crystal-ameba/ameba
     version: ~> 1.5.0
 
 license: MIT
+repository: https://github.com/russ/cable-amqp

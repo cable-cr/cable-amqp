@@ -1,0 +1,19 @@
+services:
+  lavinmq:
+    image: cloudamqp/lavinmq
+    ports:
+      - "6783:5672"    # AMQP port
+      - "16783:15672"  # Management UI port
+    environment:
+      - LAVIN_LOG_LEVEL=info
+    healthcheck:
+      test: ["CMD", "lavinmqctl", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    volumes:
+      - lavinmq_data:/var/lib/lavinmq
+
+volumes:
+  lavinmq_data:
